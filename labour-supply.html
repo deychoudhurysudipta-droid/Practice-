@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,103 +9,313 @@
 
 <meta name="description" content="Save 10-20% labour cost with DCCV. We use modern machinery to complete construction faster with high quality in Assam.">
 
-<meta name="keywords" content="labour supply Assam, construction labour Silchar, cheap labour contractor, fast construction Assam">
-
-<meta name="author" content="Dey Choudhury Construction Ventures">
-
-<link rel="icon" href="logo.png">
-
 <style>
+*{box-sizing:border-box;}
+
 body{
-margin:0;
-font-family:Arial;
-background:#000;
-color:#fff;
+    margin:0;
+    background:#000;
+    color:white;
+    font-family:Arial,sans-serif;
 }
 
 header{
-background:#0b1f3a;
-padding:15px;
-text-align:center;
+    background:#0b1f3a;
+    padding:25px 20px;
+    text-align:center;
 }
 
-header h1{
-margin:0;
-color:#f4b400;
-}
+header h1{color:#f4b400;margin:0;}
 
 .container{
-padding:20px;
+    padding:20px;
+    max-width:1200px;
+    margin:auto;
 }
 
 .hero{
-text-align:center;
-padding:40px 20px;
+    text-align:center;
+    padding:35px 10px;
 }
 
 .hero h2{
-color:#f4b400;
-font-size:32px;
+    font-size:30px;
+    margin-bottom:15px;
 }
 
-.hero p{
-font-size:18px;
-color:#ccc;
-max-width:700px;
-margin:auto;
-}
-
-.highlight{
-color:#00ffcc;
-font-weight:bold;
-}
+.hero p{color:#ccc;line-height:1.6;}
 
 .features{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-margin-top:30px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-top:30px;
 }
 
-.card{
-background:#111;
-padding:20px;
-border-radius:10px;
-box-shadow:0 0 10px rgba(255,255,255,0.1);
-transition:0.3s;
+.feature{
+    background:#111;
+    padding:22px;
+    border-radius:10px;
+    text-align:center;
+    border:1px solid #222;
 }
 
-.card:hover{
-transform:scale(1.05);
+.feature h3{color:#f4b400;}
+.feature p{color:#ccc;line-height:1.5;}
+
+.rate-card{margin-top:45px;}
+
+.rate-card > h2{
+    color:#f4b400;
+    text-align:center;
+    font-size:30px;
+    margin-bottom:30px;
 }
 
-.card h3{
-color:#f4b400;
+.rate-main-section{margin-top:35px;}
+
+.rate-main-title{
+    background:#0b1f3a;
+    color:#f4b400;
+    padding:16px;
+    border-radius:8px;
+    font-size:23px;
+    margin-bottom:20px;
+}
+
+.rate-category{
+    background:#111;
+    padding:20px;
+    border-radius:10px;
+    margin-top:20px;
+    box-shadow:0 0 10px rgba(255,255,255,0.1);
+    overflow-x:auto;
+}
+
+.rate-category h3{color:#f4b400;margin-top:0;}
+.rate-category h4{color:#fff;margin-top:20px;}
+
+.rate-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+    min-width:350px;
+}
+
+.rate-table th{
+    background:#0b1f3a;
+    color:#f4b400;
+    padding:13px;
+    text-align:left;
+}
+
+.rate-table td{
+    padding:13px;
+    border-bottom:1px solid #333;
+    color:#ddd;
+}
+
+.rate-table tr:hover{background:#1b1b1b;}
+
+.rate-price{
+    color:#00ffcc;
+    font-weight:bold;
+    white-space:nowrap;
+}
+
+.pending-rate{
+    color:#aaa;
+    font-style:italic;
+    white-space:nowrap;
+}
+
+.rate-note{
+    color:#aaa;
+    text-align:center;
+    margin-top:20px;
+    font-size:14px;
 }
 
 .cta{
-text-align:center;
-margin-top:40px;
+    text-align:center;
+    margin:45px 0;
 }
 
 .cta button{
-padding:15px 30px;
-font-size:18px;
-background:#f4b400;
-border:none;
-border-radius:5px;
-cursor:pointer;
+    background:#f4b400;
+    color:#000;
+    border:none;
+    padding:15px 28px;
+    font-size:16px;
+    font-weight:bold;
+    border-radius:6px;
+    cursor:pointer;
 }
 
-.cta button:hover{
-background:#ffcc00;
-}
+.cta button:hover{background:#ffcc33;}
 
 footer{
-text-align:center;
-padding:20px;
-background:#0b1f3a;
-margin-top:40px;
+    background:#0b1f3a;
+    text-align:center;
+    padding:20px;
+    color:#ccc;
+    margin-top:40px;
+}
+
+/* ADMIN BUTTON */
+
+.admin-area{
+    text-align:center;
+    padding:25px 15px;
+    background:#080808;
+    border-top:1px solid #222;
+}
+
+.admin-button{
+    background:#0b1f3a;
+    color:#f4b400;
+    border:1px solid #f4b400;
+    padding:13px 28px;
+    border-radius:6px;
+    font-weight:bold;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.admin-button:hover{background:#162f50;}
+
+/* ADMIN LOGIN */
+
+.admin-login{
+    display:none;
+    max-width:400px;
+    margin:25px auto;
+    background:#111;
+    border:1px solid #333;
+    border-radius:10px;
+    padding:25px;
+    text-align:left;
+}
+
+.admin-login h3{
+    color:#f4b400;
+    text-align:center;
+    margin-top:0;
+}
+
+.admin-login input{
+    width:100%;
+    padding:13px;
+    margin:10px 0;
+    background:#000;
+    border:1px solid #555;
+    color:white;
+    border-radius:5px;
+}
+
+.admin-login button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    background:#f4b400;
+    border:none;
+    border-radius:5px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.login-error{
+    color:#ff5555;
+    text-align:center;
+    font-size:13px;
+}
+
+/* ADMIN PANEL */
+
+.admin-panel{
+    display:none;
+    max-width:1000px;
+    margin:25px auto;
+    padding:20px;
+    background:#111;
+    border:1px solid #f4b400;
+    border-radius:10px;
+    text-align:left;
+}
+
+.admin-panel h3{
+    color:#f4b400;
+    text-align:center;
+}
+
+.admin-info{
+    color:#aaa;
+    text-align:center;
+    font-size:13px;
+}
+
+.admin-toolbar{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+    margin:20px 0;
+}
+
+.admin-action{
+    padding:11px 17px;
+    border:0;
+    border-radius:5px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.save-button{background:#00b894;color:#000;}
+.cancel-button{background:#555;color:white;}
+.logout-button{background:#a83232;color:white;}
+
+.admin-table-tools{
+    margin:10px 0 25px;
+}
+
+.add-row-button{
+    background:#0b1f3a;
+    color:#f4b400;
+    border:1px solid #f4b400;
+    padding:9px 14px;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.rate-table input{
+    width:100%;
+    min-width:75px;
+    padding:9px;
+    background:#000;
+    border:1px solid #666;
+    border-radius:4px;
+    color:white;
+    font-size:14px;
+}
+
+.rate-table input:focus{
+    outline:1px solid #f4b400;
+    border-color:#f4b400;
+}
+
+.admin-status{
+    text-align:center;
+    color:#00ffcc;
+    margin-top:12px;
+    font-size:13px;
+}
+
+@media(max-width:600px){
+    .hero h2{font-size:24px;}
+    .rate-card > h2{font-size:25px;}
+    .rate-main-title{font-size:20px;}
+    .rate-category{padding:14px;}
 }
 </style>
 </head>
@@ -112,69 +323,754 @@ margin-top:40px;
 <body>
 
 <header>
-<h1>DCCV Labour Services</h1>
+    <h1>DCCV Construction Ventures</h1>
+    <p>Professional Labour Supply | Assam</p>
 </header>
 
 <div class="container">
 
-<div class="hero">
-<h2>Save 10–20% Labour Cost with Smart Construction</h2>
+    <section class="hero">
+        <h2>Save 10–20% Labour Cost with Smart Construction</h2>
+        <p>
+            DCCV provides skilled labour and modern machinery
+            to complete construction faster with better quality
+            and efficient cost management.
+        </p>
+    </section>
 
-<p>
-At <span class="highlight">Dey Choudhury Construction Ventures</span>, we combine skilled labour with 
-<span class="highlight">modern machinery</span> to complete projects faster, reduce costs, and maintain top quality.
-</p>
+    <section class="features">
 
-<p>
-Get your work done <span class="highlight">faster, cheaper, and better</span> than traditional methods.
-</p>
-</div>
+        <div class="feature">
+            <h3>Cost Saving</h3>
+            <p>Reduce construction labour expenses with efficient planning.</p>
+        </div>
 
-<div class="features">
+        <div class="feature">
+            <h3>Fast Completion</h3>
+            <p>Complete work faster through organised workforce management.</p>
+        </div>
 
-<div class="card">
-<h3>💰 Cost Saving</h3>
-<p>Save up to 10–20% on labour costs by reducing manual work using advanced machines.</p>
-</div>
+        <div class="feature">
+            <h3>Skilled Workforce</h3>
+            <p>Experienced workers for different construction activities.</p>
+        </div>
 
-<div class="card">
-<h3>⚡ Fast Completion</h3>
-<p>We complete projects quickly using high-tech equipment, saving your valuable time.</p>
-</div>
+        <div class="feature">
+            <h3>Modern Machinery</h3>
+            <p>Use modern equipment for efficient construction work.</p>
+        </div>
 
-<div class="card">
-<h3>🏗 Skilled Workforce</h3>
-<p>Trained and experienced labour ensures strong and reliable construction.</p>
-</div>
+        <div class="feature">
+            <h3>Better Quality</h3>
+            <p>Maintain quality through proper supervision and execution.</p>
+        </div>
 
-<div class="card">
-<h3>🤖 Modern Machinery</h3>
-<p>We use machines like concrete vibrators, spray machines, and polishing tools.</p>
-</div>
+        <div class="feature">
+            <h3>Reliable Service</h3>
+            <p>Dependable labour supply for residential and commercial projects.</p>
+        </div>
 
-<div class="card">
-<h3>📈 Better Quality</h3>
-<p>Precision machines deliver consistent quality better than manual work.</p>
-</div>
+    </section>
 
-<div class="card">
-<h3>🔒 Reliable Service</h3>
-<p>On-time delivery with professional supervision and safety standards.</p>
-</div>
 
-</div>
+    <!-- COMPLETE DCCV LABOUR RATE CARD -->
 
-<div class="cta">
-<h2>Book Labour Service Now</h2>
-<p>Get faster construction at lower cost today.</p>
-<button onclick="alert('Contact DCCV for booking')">Contact Now</button>
-</div>
+    <section class="rate-card">
+
+        <h2>DCCV Labour Rate Card</h2>
+
+        <!-- 01 STRUCTURE -->
+
+        <div class="rate-main-section">
+
+            <h2 class="rate-main-title">01. STRUCTURE</h2>
+
+            <div class="rate-category">
+                <h3>1. Footing to Plinth</h3>
+
+                <table class="rate-table">
+                    <thead>
+                        <tr>
+                            <th>Activity</th>
+                            <th>Unit</th>
+                            <th>Labour Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Footing to Plinth Works</td>
+                            <td>As applicable</td>
+                            <td class="pending-rate">To be updated</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="rate-category">
+
+                <h3>2. RCC Structure</h3>
+
+                <h4>A. Column</h4>
+
+                <table class="rate-table">
+                    <thead>
+                        <tr>
+                            <th>Activity</th>
+                            <th>Unit</th>
+                            <th>Labour Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Steel Work</td><td>KG</td><td class="pending-rate">To be updated</td></tr>
+                        <tr><td>Shuttering</td><td>Sq.ft.</td><td class="pending-rate">To be updated</td></tr>
+                        <tr><td>Concrete Casting</td><td>CFT</td><td class="pending-rate">To be updated</td></tr>
+                    </tbody>
+                </table>
+
+                <h4>B. Beam</h4>
+
+                <table class="rate-table">
+                    <thead>
+                        <tr>
+                            <th>Activity</th>
+                            <th>Unit</th>
+                            <th>Labour Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Steel Work</td><td>KG</td><td class="pending-rate">To be updated</td></tr>
+                        <tr><td>Shuttering</td><td>Sq.ft.</td><td class="pending-rate">To be updated</td></tr>
+                        <tr><td>Concrete Casting</td><td>CFT</td><td class="pending-rate">To be updated</td></tr>
+                    </tbody>
+                </table>
+
+                <h4>C. Slab</h4>
+
+                <table class="rate-table">
+                    <thead>
+                        <tr>
+                            <th>Activity</th>
+                            <th>Unit</th>
+                            <th>Labour Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Steel Work</td><td>KG</td><td class="pending-rate">To be updated</td></tr>
+                        <tr><td>Shuttering</td><td>Sq.ft.</td><td class="pending-rate">To be updated</td></tr>
+                        <tr><td>Concrete Casting</td><td>CFT</td><td class="pending-rate">To be updated</td></tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+            <div class="rate-category">
+
+                <h3>3. Wall Work</h3>
+
+                <h4>A. Brick & Block Work</h4>
+
+                <table class="rate-table">
+                    <thead>
+                        <tr>
+                            <th>Activity</th>
+                            <th>Unit</th>
+                            <th>Labour Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>9-inch brickwork</td><td>CFT</td><td class="rate-price">₹46</td></tr>
+                        <tr><td>4.5-inch brickwork</td><td>Sq.ft.</td><td class="rate-price">₹28</td></tr>
+                        <tr><td>9-inch lightweight blockwork</td><td>Sq.ft.</td><td class="rate-price">₹26</td></tr>
+                        <tr><td>4-inch lightweight blockwork</td><td>Sq.ft.</td><td class="rate-price">₹21</td></tr>
+                    </tbody>
+                </table>
+
+                <h4>B. Wall Plaster</h4>
+
+                <table class="rate-table">
+                    <thead>
+                        <tr>
+                            <th>Activity</th>
+                            <th>Unit</th>
+                            <th>Labour Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Internal 12 mm plaster</td><td>Sq.ft.</td><td class="rate-price">₹15</td></tr>
+                        <tr><td>Internal 15 mm plaster</td><td>Sq.ft.</td><td class="rate-price">₹18</td></tr>
+                        <tr><td>External 20 mm plaster</td><td>Sq.ft.</td><td class="rate-price">₹22</td></tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </div>
+
+
+        <!-- 02 AMENITIES -->
+
+        <div class="rate-main-section">
+
+            <h2 class="rate-main-title">02. AMENITIES</h2>
+
+            <div class="rate-category">
+                <h3>1. Electrical</h3>
+                <table class="rate-table">
+                    <thead><tr><th>Activity</th><th>Unit</th><th>Labour Rate</th></tr></thead>
+                    <tbody><tr><td>Electrical Works</td><td>As applicable</td><td class="pending-rate">To be updated</td></tr></tbody>
+                </table>
+            </div>
+
+            <div class="rate-category">
+                <h3>2. Plumbing</h3>
+                <table class="rate-table">
+                    <thead><tr><th>Activity</th><th>Unit</th><th>Labour Rate</th></tr></thead>
+                    <tbody><tr><td>Plumbing Works</td><td>As applicable</td><td class="pending-rate">To be updated</td></tr></tbody>
+                </table>
+            </div>
+
+            <div class="rate-category">
+                <h3>3. Door, Windows & Ventilation</h3>
+                <table class="rate-table">
+                    <thead><tr><th>Activity</th><th>Unit</th><th>Labour Rate</th></tr></thead>
+                    <tbody><tr><td>Door, Windows & Ventilation Works</td><td>As applicable</td><td class="pending-rate">To be updated</td></tr></tbody>
+                </table>
+            </div>
+
+            <div class="rate-category">
+                <h3>4. Sanitary</h3>
+                <table class="rate-table">
+                    <thead><tr><th>Activity</th><th>Unit</th><th>Labour Rate</th></tr></thead>
+                    <tbody><tr><td>Sanitary Works</td><td>As applicable</td><td class="pending-rate">To be updated</td></tr></tbody>
+                </table>
+            </div>
+
+        </div>
+
+
+        <!-- 03 FINISH -->
+
+        <div class="rate-main-section">
+
+            <h2 class="rate-main-title">03. FINISH</h2>
+
+            <div class="rate-category">
+                <h3>1. Waterproofing</h3>
+                <table class="rate-table">
+                    <thead><tr><th>Activity</th><th>Unit</th><th>Labour Rate</th></tr></thead>
+                    <tbody><tr><td>Waterproofing Works</td><td>As applicable</td><td class="pending-rate">To be updated</td></tr></tbody>
+                </table>
+            </div>
+
+            <div class="rate-category">
+                <h3>2. Painting & Wall Finish</h3>
+                <table class="rate-table">
+                    <thead><tr><th>Activity</th><th>Unit</th><th>Labour Rate</th></tr></thead>
+                    <tbody><tr><td>Painting & Wall Finish Works</td><td>As applicable</td><td class="pending-rate">To be updated</td></tr></tbody>
+                </table>
+            </div>
+
+            <div class="rate-category">
+                <h3>3. Floor & Tiles</h3>
+                <table class="rate-table">
+                    <thead><tr><th>Activity</th><th>Unit</th><th>Labour Rate</th></tr></thead>
+                    <tbody><tr><td>Floor & Tiles Works</td><td>As applicable</td><td class="pending-rate">To be updated</td></tr></tbody>
+                </table>
+            </div>
+
+            <div class="rate-category">
+                <h3>4. False Ceiling</h3>
+                <table class="rate-table">
+                    <thead><tr><th>Activity</th><th>Unit</th><th>Labour Rate</th></tr></thead>
+                    <tbody><tr><td>False Ceiling Works</td><td>As applicable</td><td class="pending-rate">To be updated</td></tr></tbody>
+                </table>
+            </div>
+
+            <div class="rate-category">
+                <h3>5. Fabrication & Railing</h3>
+                <table class="rate-table">
+                    <thead><tr><th>Activity</th><th>Unit</th><th>Labour Rate</th></tr></thead>
+                    <tbody><tr><td>Fabrication & Railing Works</td><td>As applicable</td><td class="pending-rate">To be updated</td></tr></tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <p class="rate-note">
+            All rates are labour rates. Material costs are not included.
+            Rates marked "To be updated" will be confirmed separately.
+        </p>
+
+    </section>
+
+
+    <div class="cta">
+        <button onclick="alert('Contact DCCV for booking')">
+            Contact DCCV for booking
+        </button>
+    </div>
 
 </div>
 
 <footer>
-<p>© 2026 Dey Choudhury Construction Ventures | Assam</p>
+    © 2026 Dey Choudhury Construction Ventures | Assam
 </footer>
+
+
+<!-- ADMIN BUTTON BELOW THE PAGE -->
+
+<div class="admin-area">
+
+    <button class="admin-button" onclick="showAdminLogin()">
+        ADMIN LOGIN
+    </button>
+
+    <div class="admin-login" id="adminLogin">
+
+        <h3>DCCV Admin Access</h3>
+
+        <input
+            type="password"
+            id="adminPassword"
+            placeholder="Enter Admin Password"
+            autocomplete="current-password"
+        >
+
+        <button onclick="loginAdmin()">LOGIN</button>
+
+        <p class="login-error" id="loginError"></p>
+
+    </div>
+
+
+    <!-- ADMIN PANEL -->
+
+    <div class="admin-panel" id="adminPanel">
+
+        <h3>DCCV RATE CARD MANAGEMENT</h3>
+
+        <p class="admin-info">
+            Edit activity names, measurement units and labour rates.
+            Add new rows wherever required.
+        </p>
+
+        <div class="admin-toolbar">
+
+            <button class="admin-action save-button" onclick="saveRates()">
+                SAVE ALL CHANGES
+            </button>
+
+            <button class="admin-action cancel-button" onclick="cancelEditing()">
+                CANCEL
+            </button>
+
+            <button class="admin-action logout-button" onclick="logoutAdmin()">
+                LOGOUT
+            </button>
+
+        </div>
+
+        <p class="admin-status" id="adminStatus"></p>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* ADMIN PASSWORD */
+
+const ADMIN_PASSWORD = "joymaaKali23#";
+
+let adminLoggedIn = false;
+
+
+/* SHOW LOGIN */
+
+function showAdminLogin(){
+
+    if(adminLoggedIn){
+        document.getElementById("adminPanel").style.display = "block";
+        return;
+    }
+
+    const login = document.getElementById("adminLogin");
+
+    login.style.display =
+        login.style.display === "block" ? "none" : "block";
+}
+
+
+/* ADMIN LOGIN */
+
+function loginAdmin(){
+
+    const enteredPassword =
+        document.getElementById("adminPassword").value;
+
+    if(enteredPassword === ADMIN_PASSWORD){
+
+        adminLoggedIn = true;
+
+        document.getElementById("adminLogin").style.display = "none";
+        document.getElementById("adminPanel").style.display = "block";
+        document.getElementById("loginError").textContent = "";
+        document.getElementById("adminPassword").value = "";
+
+        enableEditing();
+
+    }else{
+
+        document.getElementById("loginError").textContent =
+            "Incorrect password. Please try again.";
+
+    }
+
+}
+
+
+/* LOAD SAVED RATE DATA */
+
+function loadSavedRates(){
+
+    const savedData = localStorage.getItem("dccvLabourRates");
+
+    if(!savedData) return;
+
+    try{
+
+        const data = JSON.parse(savedData);
+        const tables = document.querySelectorAll(".rate-table");
+
+        tables.forEach((table,index)=>{
+
+            if(!Array.isArray(data[index])) return;
+
+            const tbody = table.querySelector("tbody");
+            tbody.innerHTML = "";
+
+            data[index].forEach(item=>{
+
+                const row = document.createElement("tr");
+
+                item.forEach(value=>{
+
+                    const cell = document.createElement("td");
+                    cell.textContent = value;
+                    row.appendChild(cell);
+
+                });
+
+                tbody.appendChild(row);
+
+            });
+
+        });
+
+        applyRateStyles();
+
+    }catch(error){
+
+        console.error("Could not load saved rates:",error);
+
+    }
+
+}
+
+
+/* KEEP RATE DISPLAY STYLING */
+
+function applyRateStyles(){
+
+    document.querySelectorAll(".rate-table tbody tr").forEach(row=>{
+
+        const rateCell = row.cells[2];
+
+        if(!rateCell) return;
+
+        const value = rateCell.textContent.trim();
+
+        rateCell.className = "";
+
+        if(value.toLowerCase().includes("to be updated")){
+            rateCell.classList.add("pending-rate");
+        }else{
+            rateCell.classList.add("rate-price");
+        }
+
+    });
+
+}
+
+
+/* ENABLE EDITING */
+
+function enableEditing(){
+
+    const tables = document.querySelectorAll(".rate-table");
+
+    tables.forEach((table,tableIndex)=>{
+
+        if(table.dataset.editing === "true") return;
+
+        table.dataset.editing = "true";
+
+        const tbody = table.querySelector("tbody");
+
+        tbody.querySelectorAll("tr").forEach(row=>{
+            makeRowEditable(row);
+        });
+
+        const tools = document.createElement("div");
+
+        tools.className = "admin-table-tools";
+
+        const addButton = document.createElement("button");
+
+        addButton.className = "add-row-button";
+        addButton.textContent = "+ Add Activity";
+
+        addButton.onclick = function(){
+            addNewRow(tbody);
+        };
+
+        tools.appendChild(addButton);
+
+        table.after(tools);
+
+    });
+
+}
+
+
+/* CONVERT ROW INTO INPUT FIELDS */
+
+function makeRowEditable(row){
+
+    if(row.dataset.editable === "true") return;
+
+    row.dataset.editable = "true";
+
+    Array.from(row.cells).forEach(cell=>{
+
+        const originalValue = cell.textContent.trim();
+
+        const input = document.createElement("input");
+
+        input.type = "text";
+        input.value = originalValue;
+
+        cell.textContent = "";
+        cell.appendChild(input);
+
+    });
+
+}
+
+
+/* ADD NEW ACTIVITY */
+
+function addNewRow(tbody){
+
+    if(!adminLoggedIn) return;
+
+    const row = document.createElement("tr");
+
+    const activityCell = document.createElement("td");
+    const unitCell = document.createElement("td");
+    const rateCell = document.createElement("td");
+
+    const activityInput = document.createElement("input");
+    activityInput.type = "text";
+    activityInput.placeholder = "Activity name";
+
+    const unitInput = document.createElement("input");
+    unitInput.type = "text";
+    unitInput.placeholder = "Unit";
+
+    const rateInput = document.createElement("input");
+    rateInput.type = "text";
+    rateInput.placeholder = "₹ Rate";
+
+    activityCell.appendChild(activityInput);
+    unitCell.appendChild(unitInput);
+    rateCell.appendChild(rateInput);
+
+    row.appendChild(activityCell);
+    row.appendChild(unitCell);
+    row.appendChild(rateCell);
+
+    row.dataset.editable = "true";
+
+    tbody.appendChild(row);
+
+    activityInput.focus();
+
+}
+
+
+/* SAVE ALL RATE CHANGES */
+
+function saveRates(){
+
+    if(!adminLoggedIn) return;
+
+    const tables = document.querySelectorAll(".rate-table");
+    const allData = [];
+
+    tables.forEach(table=>{
+
+        const tableData = [];
+
+        table.querySelectorAll("tbody tr").forEach(row=>{
+
+            const values = [];
+
+            row.querySelectorAll("td").forEach(cell=>{
+
+                const input = cell.querySelector("input");
+
+                values.push(
+                    input ? input.value.trim() : cell.textContent.trim()
+                );
+
+            });
+
+            tableData.push(values);
+
+        });
+
+        allData.push(tableData);
+
+    });
+
+    try{
+
+        localStorage.setItem(
+            "dccvLabourRates",
+            JSON.stringify(allData)
+        );
+
+        /* DISPLAY SAVED VALUES */
+
+        tables.forEach((table,index)=>{
+
+            const tbody = table.querySelector("tbody");
+            tbody.innerHTML = "";
+
+            allData[index].forEach(item=>{
+
+                const row = document.createElement("tr");
+
+                item.forEach(value=>{
+
+                    const cell = document.createElement("td");
+                    cell.textContent = value;
+                    row.appendChild(cell);
+
+                });
+
+                tbody.appendChild(row);
+
+            });
+
+            table.dataset.editing = "false";
+
+        });
+
+        /* REMOVE ADD BUTTONS */
+
+        document.querySelectorAll(".admin-table-tools").forEach(tool=>{
+            tool.remove();
+        });
+
+        applyRateStyles();
+
+        document.getElementById("adminStatus").textContent =
+            "All labour rates saved successfully on this device.";
+
+        /* RE-ENABLE EDITING */
+
+        enableEditing();
+
+    }catch(error){
+
+        document.getElementById("adminStatus").textContent =
+            "Unable to save. Browser storage may be full or unavailable.";
+
+    }
+
+}
+
+
+/* CANCEL EDITING */
+
+function cancelEditing(){
+
+    if(!adminLoggedIn) return;
+
+    loadSavedRates();
+
+    document.querySelectorAll(".rate-table").forEach(table=>{
+        table.dataset.editing = "false";
+    });
+
+    document.querySelectorAll(".admin-table-tools").forEach(tool=>{
+        tool.remove();
+    });
+
+    document.getElementById("adminStatus").textContent =
+        "Unsaved changes discarded.";
+
+    enableEditing();
+
+}
+
+
+/* LOGOUT */
+
+function logoutAdmin(){
+
+    adminLoggedIn = false;
+
+    document.getElementById("adminPanel").style.display = "none";
+    document.getElementById("adminLogin").style.display = "none";
+    document.getElementById("adminStatus").textContent = "";
+
+    document.querySelectorAll(".rate-table").forEach(table=>{
+        table.dataset.editing = "false";
+    });
+
+    document.querySelectorAll(".admin-table-tools").forEach(tool=>{
+        tool.remove();
+    });
+
+    loadSavedRates();
+
+}
+
+
+/* ENTER KEY LOGIN */
+
+document.getElementById("adminPassword").addEventListener("keydown",function(event){
+
+    if(event.key === "Enter"){
+        loginAdmin();
+    }
+
+});
+
+
+/* LOAD SAVED DATA WHEN PAGE OPENS */
+
+document.addEventListener("DOMContentLoaded",function(){
+
+    loadSavedRates();
+
+});
+
+</script>
 
 </body>
 </html>
